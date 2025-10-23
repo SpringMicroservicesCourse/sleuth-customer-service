@@ -33,12 +33,6 @@ public class FeignTracingConfig {
         return new RequestInterceptor() {
             @Override
             public void apply(RequestTemplate template) {
-                // 過濾掉健康檢查端點
-                String url = template.url();
-                if (url != null && url.contains("/actuator/health")) {
-                    return;
-                }
-
                 // 獲取當前 span
                 Span currentSpan = tracer.currentSpan();
                 if (currentSpan != null) {
