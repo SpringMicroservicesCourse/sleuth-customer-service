@@ -227,7 +227,7 @@ resilience4j.circuitbreaker.instances.menu.wait-duration-in-open-state=5000
 resilience4j.circuitbreaker.instances.menu.ring-buffer-size-in-closed-state=5
 
 # 艙壁模式配置
-resilience4j.bulkhead.instances.order.max-concurrent-call=1
+resilience4j.bulkhead.instances.order.max-concurrent-calls=1
 resilience4j.bulkhead.instances.order.max-wait-time=5
 resilience4j.bulkhead.instances.menu.max-concurrent-call=5
 ```
